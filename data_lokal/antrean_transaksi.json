@@ -1,0 +1,11 @@
+[
+  {"no_transaksi":"TRX-20261203-0001", "kunci_idempoten":"IDEMP-528704ee-85ac-4d11-9bd8-0cd382d9c622", "total":193800, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0002", "kunci_idempoten":"IDEMP-520e35ae-d983-4316-8a19-b540d6f0631d", "total":98000, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0003", "kunci_idempoten":"IDEMP-6091d3ec-88ad-49af-b7a4-cd68e35fe8f8", "total":100000, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0004", "kunci_idempoten":"IDEMP-da6bcfb5-8f5d-46e5-8d9f-929d5fa075d8", "total":113050, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0005", "kunci_idempoten":"IDEMP-e711adf2-cfc4-477f-aaf7-d5c7452e0d26", "total":108300, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0007", "kunci_idempoten":"IDEMP-b9f8bbc6-e355-4ce2-bf39-eb2c98ce2c1f", "total":18000, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0008", "kunci_idempoten":"IDEMP-ae403eab-4182-42cf-8ff5-69e31cb7c703", "total":18000, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0009", "kunci_idempoten":"IDEMP-84bf25e6-98fc-4b8f-ac08-3f1eef981472", "total":18000, "status":"Terkirim"},
+  {"no_transaksi":"TRX-20261203-0012", "kunci_idempoten":"IDEMP-3b3fbe8f-3850-4a77-aaa9-857c775fc8dc", "total":114000, "status":"Terkirim"}
+]
